@@ -1,1 +1,1 @@
-hi
+kubectl delete service order-service 
